@@ -212,6 +212,17 @@ def gate(code, data, m7):
     return doc
 
 
+def restore_reads(seen, fit_reads, guided_reads, primary, pins):
+    """Restore both footprints. A guided fit can use fewer chunks than Repair."""
+    for reads, allowed in ((fit_reads, primary), (guided_reads, pins)):
+        for key, value in reads.items():
+            require(
+                allowed is None or (key in allowed and allowed[key] == value),
+                "source on resume",
+            )
+            require(seen.setdefault(key, value) == value, "inconsistent source on resume")
+
+
 def trial(folder, book, scroll, code, ref):
     require(
         [sha(Path(x.__file__).read_bytes()) for x in (mesh, pipeline)]
@@ -263,11 +274,13 @@ def trial(folder, book, scroll, code, ref):
             )
             if rec["status"] == "proposed":
                 require(sha(p.read_bytes()) == rec["guided"], "wrong result on resume")
-            for k, val in rec["reads"].items():
-                require(
-                    v.reads.setdefault(k, val) == val and (not ref or val == pins[k]),
-                    "source on resume",
-                )
+            require(
+                sha((folder / (token + ".npz")).read_bytes()) == parent["archive"],
+                "fit archive on resume",
+            )
+            restore_reads(
+                v.reads, parent["reads"], rec["reads"], primary, pins if ref else None
+            )
             print(scroll, j, "resume", flush=True)
         else:
             v.each = {}

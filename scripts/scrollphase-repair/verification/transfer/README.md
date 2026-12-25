@@ -36,6 +36,7 @@ Run from `scripts/scrollphase-repair` on the verifier branch. Use Python 3.12 an
 python -m pip install . requests
 d=verification/transfer
 python "$d/audit.py"
+python "$d/test_resume.py" -v
 python "$d/chart.py"
 ```
 
@@ -57,6 +58,8 @@ python "$d/comparator.py" "$t" "$run/fill.py" "$data" "$run/m7" --reference "$d"
 python "$d/score.py" "$t" --reference "$d"
 python "$d/audit.py" --folder "$t" --arrays
 ```
+
+If a network request interrupts the comparison, run the same `comparator.py` command again with the same directory and reference. On resume, the checker verifies each saved fit archive and guided output. It restores the blocks read by both methods before checking coverage. Repair used 33 blocks on PHerc. 814 and 41 on PHerc. 841 that the published method did not read. Use a new empty directory for an independent rerun.
 
 On the two [PHerc. 1447 controls](control.json) the harmonic coordinates reproduced exactly. Of 663,552 guided coordinate components, 199 differed, with a maximum change of 0.0009765625 voxel. The tolerance fixed in advance was 0.01 voxel. The sparse control volume had three implicit blocks in the bounding boxes. All trilinear samples that crossed block boundaries used measured corners. The new M7 runs read 172 and 219 distinct blocks. The published method used 139 and 178 of those respectively. All production arrays agreed with the original fit. The independent rescore used the original benchmark table routine and the stored proposal arrays to check all 120 rows and 15 pooled method rows.
 

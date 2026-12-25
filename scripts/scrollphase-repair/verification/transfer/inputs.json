@@ -1,0 +1,89 @@
+{
+ "license": "cc-by-nc-4.0",
+ "repo": "GreenTomato5/herculaneum-winding-meshes",
+ "revision": "04b7eab94d59c24b09968c7c84757c7d7e54de23",
+ "scrolls": {
+  "PHerc0814": {
+   "assets": {
+    "meta.json": {
+     "blobId": "7775c979c361928fd208619efbfbb6f2b78ce87b",
+     "rfilename": "PHerc0814_b1/x_T040_FS100H_pf/meta.json",
+     "size": 2777
+    },
+    "x.tif": {
+     "blobId": "8c9aeb6d53de350af09afcdf8b0b9975763e215a",
+     "lfs": {
+      "pointerSize": 132,
+      "sha256": "398f9abd4e9b964996756ab4c161c3e37a25aad727cfc9520d25f9a6f81039ab",
+      "size": 8989224
+     },
+     "rfilename": "PHerc0814_b1/x_T040_FS100H_pf/x.tif",
+     "size": 8989224
+    },
+    "y.tif": {
+     "blobId": "5afdf4d345f3d945184f7f5192f982fb487b1523",
+     "lfs": {
+      "pointerSize": 132,
+      "sha256": "fa79ff105ae79be619225940e2c00af6cb467858d071c218d5858138b309cc8d",
+      "size": 8989224
+     },
+     "rfilename": "PHerc0814_b1/x_T040_FS100H_pf/y.tif",
+     "size": 8989224
+    },
+    "z.tif": {
+     "blobId": "f8eb92e986ac7a66545f6325a0db435126546dd8",
+     "lfs": {
+      "pointerSize": 132,
+      "sha256": "8fdc4d8a72f7c9aace78de5efce438c97aefd67327dad1ce9a07ad9a7ff01d30",
+      "size": 8989224
+     },
+     "rfilename": "PHerc0814_b1/x_T040_FS100H_pf/z.tif",
+     "size": 8989224
+    }
+   },
+   "m7": "PHerc0814/representations/predictions/surfaces/20250804134230-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/",
+   "scan": "20250804134230"
+  },
+  "PHerc0841": {
+   "assets": {
+    "meta.json": {
+     "blobId": "4c769ae9e6f7061aefa3861d644cac8628551448",
+     "rfilename": "PHerc0841/x_p841_b1_T040_FS100H_pf/meta.json",
+     "size": 2820
+    },
+    "x.tif": {
+     "blobId": "3be2cbc3929ee9cdca663768da8c019cff00106e",
+     "lfs": {
+      "pointerSize": 133,
+      "sha256": "7602939591805a20eaee6ead782af3bb1e37670127f306c18a7ad2b4cf7e03f8",
+      "size": 20171144
+     },
+     "rfilename": "PHerc0841/x_p841_b1_T040_FS100H_pf/x.tif",
+     "size": 20171144
+    },
+    "y.tif": {
+     "blobId": "8840bf78da700aa7382829f49d543d9c51f339fb",
+     "lfs": {
+      "pointerSize": 133,
+      "sha256": "293ff7dd3d8719eb0706ba25586bf5581b803d1108dfb5eb8552342dc4880f86",
+      "size": 20171144
+     },
+     "rfilename": "PHerc0841/x_p841_b1_T040_FS100H_pf/y.tif",
+     "size": 20171144
+    },
+    "z.tif": {
+     "blobId": "19a355570a62fd3c4dacafbc49282f0cdd40fa30",
+     "lfs": {
+      "pointerSize": 133,
+      "sha256": "c405c9aace22fb8e1b72b868e900d866a6d9adf0fffb9326c1779be881b09a07",
+      "size": 20171144
+     },
+     "rfilename": "PHerc0841/x_p841_b1_T040_FS100H_pf/z.tif",
+     "size": 20171144
+    }
+   },
+   "m7": "PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/",
+   "scan": "20250821151531"
+  }
+ }
+}

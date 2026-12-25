@@ -1,0 +1,127 @@
+{
+  "ct_blocks": 629,
+  "ct_bytes": 1319108608,
+  "ct_inventory": "e84f02f6d17620c00fd86818a248068266f1f82ca37ba5a78b6a560e90848913",
+  "logits": 216,
+  "records": {
+    "w058-00": {
+      "additional_section_blocks": [],
+      "sha256": "d06aebdce5104ffc7a2f4e69ffe2d96c83d5a3917569b87ebe4312940442a633"
+    },
+    "w058-01": {
+      "additional_section_blocks": [],
+      "sha256": "df1f471354ff4fe6da80ccb2ed1a34593073d46e939a905682b65797ca5b3564"
+    },
+    "w058-02": {
+      "additional_section_blocks": [],
+      "sha256": "de5cb6102a7f8f677323b52f98511ee64d00fa32dd6289731ed70101ee0847a9"
+    },
+    "w058-03": {
+      "additional_section_blocks": [],
+      "sha256": "641450254d21d5e38436329b37bce2e861fa6b67f470774152f26cf8497da925"
+    },
+    "w058-04": {
+      "additional_section_blocks": [],
+      "sha256": "a5b80e7576e5228afab4a00394393b8886c5003e666a6331e0d55349696cb2b5"
+    },
+    "w058-05": {
+      "additional_section_blocks": [],
+      "sha256": "eed7641242d36fdfa58d1b8609ee5d1bfcade5d3c7fecee1a4b80d2ab27c55d3"
+    },
+    "w058-06": {
+      "additional_section_blocks": [],
+      "sha256": "d83ad8b6b7d75aa6a612e8ef88b90f26e33dc5bcf8c4e0eeab60664602599191"
+    },
+    "w058-07": {
+      "additional_section_blocks": [
+        "0/106/17/29",
+        "0/106/18/29",
+        "0/106/19/29",
+        "0/107/17/29",
+        "0/107/18/29",
+        "0/107/19/29",
+        "0/108/17/29",
+        "0/108/18/29",
+        "0/108/19/29",
+        "0/109/17/29",
+        "0/109/18/29"
+      ],
+      "sha256": "6bac811ea9b3ef520058501f42530f39ecf8cfb37d74732b73383d74a1426aaf"
+    },
+    "w058-08": {
+      "additional_section_blocks": [
+        "0/110/21/22",
+        "0/110/21/23",
+        "0/111/21/22",
+        "0/111/21/23"
+      ],
+      "sha256": "ac3439d6f490de8e07ef022808cbe2f0db3e12dd623389658a8374d3fb73d278"
+    },
+    "w058-09": {
+      "additional_section_blocks": [],
+      "sha256": "141abcab0804b6a984953278848a9806ecf817c1e1a036264b688a38ed72a403"
+    },
+    "w058-10": {
+      "additional_section_blocks": [],
+      "sha256": "6b98c73d3c97a185f3fd5efe501cae2d43381b734965b1ccee6f70d3eb668733"
+    },
+    "w058-11": {
+      "additional_section_blocks": [],
+      "sha256": "7434faee9b1d8ec35f6e941b196bb5a19cee273aeab77f91d5eb4cbc437f5b04"
+    },
+    "w060-00": {
+      "additional_section_blocks": [],
+      "sha256": "35ae4dac902c594f7d2270ff638a00398d0b90ff24bd76ad4b6d885cc104f8b2"
+    },
+    "w060-01": {
+      "additional_section_blocks": [],
+      "sha256": "d0798ddbeab3f1c9691e305ae3b8128038e87c025475bbaa9767fde30e18bf1b"
+    },
+    "w060-02": {
+      "additional_section_blocks": [],
+      "sha256": "7fed305b421fa7d7e353affd68aab911fabcb8c8053b665313bd6a89c26c45de"
+    },
+    "w060-03": {
+      "additional_section_blocks": [],
+      "sha256": "4671963f184b55e8248c3f12545644e4ef07ddaea55de2a1b970c98ed3f3457f"
+    },
+    "w060-04": {
+      "additional_section_blocks": [],
+      "sha256": "89ba78d2e99d69ac0b2640352fbf8b8ccd0574d0f8dc3237b1e85f4a73b9904f"
+    },
+    "w060-05": {
+      "additional_section_blocks": [],
+      "sha256": "0a1fde2066c0ad72d212eac00a50392cdc918efb85e42dc2bcb31af77b52364b"
+    },
+    "w060-06": {
+      "additional_section_blocks": [],
+      "sha256": "effdc8d67891942a041ac22d1f336b9251bf869e65e16a758c7ed2204c158e4d"
+    },
+    "w060-07": {
+      "additional_section_blocks": [],
+      "sha256": "82a61a856e305035996432dc95549461ffb606f9b85642a5aef1804c6676ff74"
+    },
+    "w060-08": {
+      "additional_section_blocks": [],
+      "sha256": "682ac545227df1412cd750684109a05c30353f7f1440e62dc42fdfcb7dac2ac0"
+    },
+    "w060-09": {
+      "additional_section_blocks": [],
+      "sha256": "0f7451f407ab7ed41d5e842aebdea5e042b598eb7b602753b166cfbd6a238886"
+    },
+    "w060-10": {
+      "additional_section_blocks": [],
+      "sha256": "7cff0aa750e8d41e4cfa4c8f60cfa887f6900344e3e734774559385a68f3ef76"
+    },
+    "w060-11": {
+      "additional_section_blocks": [],
+      "sha256": "c5f6f4cf8537bc07373737d027eda33c63163da8ba38578493f8c36dc524d47c"
+    }
+  },
+  "registered": {
+    "measured.json": "4372c6274fe75166c610abe1e9c277b65e8203eaf2555f5528c7106cb8dcff70",
+    "sections.json": "5ebd33dfa663670cdca204e8e22d049351b95dec438fe4c55dc1485e0232009e",
+    "tile-locks.json": "f2ac8002d9c05eaed58c7ff82a9fdbd7c2de5c40e76bba2b2aaf56ca40ac4703"
+  },
+  "section_sets": 24
+}

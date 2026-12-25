@@ -1,0 +1,45 @@
+{
+ "cases": {
+  "w058": {
+   "guided": {
+    "changed_coordinates": 121,
+    "coordinates": 331776,
+    "expected": "8d24b8d8e744e19860c3155396e0ae1928a1d6cae1dd8d7ec1a0b24d037a11e4",
+    "max_error": 0.0009765625,
+    "prediction": "a5d13dad4b2013252e32087afa006c19e80a522e007bbde518e340ac0d5abd94"
+   },
+   "harmonic": {
+    "changed_coordinates": 0,
+    "coordinates": 331776,
+    "expected": "da8e39cc1bb35bb0f96b893b2f4144adcfc103e95374716c14ff48f171899669",
+    "max_error": 0.0,
+    "prediction": "da8e39cc1bb35bb0f96b893b2f4144adcfc103e95374716c14ff48f171899669"
+   }
+  },
+  "w060": {
+   "guided": {
+    "changed_coordinates": 78,
+    "coordinates": 331776,
+    "expected": "605a346c53fa627321c56f714d917378cbe1dfb1f2cce4c3d8e275ab939cca30",
+    "max_error": 0.0009765625,
+    "prediction": "d76f4cf18107633d5e6cc926baf4c7b093c8fb1b9dbddf49ae83a52858b78f96"
+   },
+   "harmonic": {
+    "changed_coordinates": 0,
+    "coordinates": 331776,
+    "expected": "e00aad577d150e1f539a72590ceb46657addb036b9d1a2af24c35a7b201589cd",
+    "max_error": 0.0,
+    "prediction": "e00aad577d150e1f539a72590ceb46657addb036b9d1a2af24c35a7b201589cd"
+   }
+  }
+ },
+ "code": "b7bf07a94b5152917954d551d6e1b6b06ed6bd30007638b59c4a8b6d6d0869a8",
+ "index": "ba6968ad1448cefa83e814412b07a621442f2c00a5a7f5bca7653ff7c3065488",
+ "revision": "bae01dea0e894d54e7e5ff9cf4f21455c4dad67d",
+ "source_blocks": 218,
+ "unsampled_corners": [
+  "0/71/14/16",
+  "0/72/14/16",
+  "0/73/14/16"
+ ]
+}

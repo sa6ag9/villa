@@ -1,0 +1,600 @@
+{
+ "cases": 24,
+ "display": [
+  "PHerc0814-01",
+  "PHerc0814-11",
+  "PHerc0814-09",
+  "PHerc0841-01",
+  "PHerc0841-12",
+  "PHerc0841-10"
+ ],
+ "flagged": 2,
+ "production": {
+  "PHerc0814-01": {
+   "col": 1280,
+   "flags": [],
+   "id": "02b51b92fba16b9b6d2db067ab6ce4727e371e2de8f277826a4dcad6c8b36c65",
+   "production": "proposed",
+   "row": 320,
+   "upstream": "proposed"
+  },
+  "PHerc0814-02": {
+   "col": 480,
+   "flags": [],
+   "id": "0efffe75e9752a06879287d042a665c98318fae8c98d221480ffeb3a0fc4934b",
+   "production": "proposed",
+   "row": 560,
+   "upstream": "proposed"
+  },
+  "PHerc0814-03": {
+   "col": 400,
+   "flags": [],
+   "id": "139cb366fef59c0cd4c3e570f40516e068060ef29bb43bc51813d5b1b74c0611",
+   "production": "proposed",
+   "row": 480,
+   "upstream": "proposed"
+  },
+  "PHerc0814-04": {
+   "col": 560,
+   "flags": [],
+   "id": "21d1ce09f4f05105831c058ecce74d563aa21426a684a15804ddd92fc32ee53d",
+   "production": "proposed",
+   "row": 640,
+   "upstream": "proposed"
+  },
+  "PHerc0814-05": {
+   "col": 1360,
+   "flags": [],
+   "id": "252424bf72b91ea870589aba1f021a3fa1251d394d331508e7a11084f48f8f65",
+   "production": "proposed",
+   "row": 480,
+   "upstream": "proposed"
+  },
+  "PHerc0814-06": {
+   "col": 1440,
+   "flags": [],
+   "id": "286ff7d98ecabb39213ac6775666e354283ea8438c007db79686f8595d236e2b",
+   "production": "proposed",
+   "row": 480,
+   "upstream": "proposed"
+  },
+  "PHerc0814-07": {
+   "col": 960,
+   "flags": [],
+   "id": "304ecd860adea6c61d5beeaaec24a5f021637062d0c72bd42a5f4979caff02c0",
+   "production": "proposed",
+   "row": 400,
+   "upstream": "proposed"
+  },
+  "PHerc0814-08": {
+   "col": 1680,
+   "flags": [
+    "exceeds 12 voxels from plate"
+   ],
+   "id": "338b47ca0a741f76e9f427e839a52f2a094d4edf0249fd5b61426b46f054972c",
+   "production": "proposed",
+   "row": 560,
+   "upstream": "proposed"
+  },
+  "PHerc0814-09": {
+   "col": 1840,
+   "flags": [
+    "exceeds 12 voxels from plate"
+   ],
+   "id": "392bbca83fde5301050897b639af387b0afeadfbff552ca2983b5485be385e1a",
+   "production": "proposed",
+   "row": 320,
+   "upstream": "proposed"
+  },
+  "PHerc0814-10": {
+   "col": 240,
+   "flags": [],
+   "id": "43549687924fb05ddcde0bb0837dd97aa466ae2c010e294ae37ea3db9abaa230",
+   "production": "proposed",
+   "row": 480,
+   "upstream": "proposed"
+  },
+  "PHerc0814-11": {
+   "col": 720,
+   "flags": [],
+   "id": "5a1f5e4312d8ff91559025962cce4e44376424ada750af2f0124a3fbbbbdd1d5",
+   "production": "proposed",
+   "row": 480,
+   "upstream": "proposed"
+  },
+  "PHerc0814-12": {
+   "col": 400,
+   "flags": [],
+   "id": "60c0277511b0fc27391bacea722570dd40fa683417f7332ecc74fb4fd9566ed6",
+   "production": "proposed",
+   "row": 560,
+   "upstream": "proposed"
+  },
+  "PHerc0841-01": {
+   "col": 2480,
+   "flags": [],
+   "id": "0026494abe3ea29c9c25d788fe402bc4e5a1593afd10862ce833c2432ec4e90e",
+   "production": "proposed",
+   "row": 1280,
+   "upstream": "proposed"
+  },
+  "PHerc0841-02": {
+   "col": 1520,
+   "flags": [],
+   "id": "02f45849efdc837fdaf842c7717cf09abef4342ef939c52a64f712d6c16392b4",
+   "production": "proposed",
+   "row": 880,
+   "upstream": "proposed"
+  },
+  "PHerc0841-03": {
+   "col": 2400,
+   "flags": [],
+   "id": "05c270b708b63ab421b7395cdb30898e31d7f2213d1336321952dc2f58793ef1",
+   "production": "proposed",
+   "row": 720,
+   "upstream": "proposed"
+  },
+  "PHerc0841-04": {
+   "col": 1680,
+   "flags": [],
+   "id": "06798fdd3d75e7ee7ea342e4e0172f6566c5739db139fd2b3c03c790a7af1ad2",
+   "production": "proposed",
+   "row": 1040,
+   "upstream": "proposed"
+  },
+  "PHerc0841-05": {
+   "col": 640,
+   "flags": [],
+   "id": "06e70404340f4a049bac58fd4f68dbcff53fef79b256b944c6b0c12f1434a9de",
+   "production": "proposed",
+   "row": 1360,
+   "upstream": "proposed"
+  },
+  "PHerc0841-06": {
+   "col": 800,
+   "flags": [],
+   "id": "072535b17aa01c444ba65bf5acf10afeb094848921c16bc027aa685afd456134",
+   "production": "proposed",
+   "row": 1040,
+   "upstream": "proposed"
+  },
+  "PHerc0841-07": {
+   "col": 2240,
+   "flags": [],
+   "id": "0968bd1e63eefc511a98b83245d869ecdcf88648583a04f7762f07de21f2a3ed",
+   "production": "proposed",
+   "row": 1200,
+   "upstream": "proposed"
+  },
+  "PHerc0841-08": {
+   "col": 2080,
+   "flags": [],
+   "id": "09e5bdf888348706f58feb78635fa6bb4e23074d74325971b3ea8bcff76d9138",
+   "production": "proposed",
+   "row": 240,
+   "upstream": "proposed"
+  },
+  "PHerc0841-09": {
+   "col": 800,
+   "flags": [],
+   "id": "0dd541657f3c2c39052208c41b05c9a56c44b26c796deeebb41fbb2771fee3d9",
+   "production": "proposed",
+   "row": 240,
+   "upstream": "proposed"
+  },
+  "PHerc0841-10": {
+   "col": 1200,
+   "flags": [],
+   "id": "0ff34ccf76ee80af58fc65956e6c8a55efb84182cbb639a2982b105691b8fcdc",
+   "production": "proposed",
+   "row": 320,
+   "upstream": "proposed"
+  },
+  "PHerc0841-11": {
+   "col": 2480,
+   "flags": [],
+   "id": "100208c583c9291413c26a463bd8f91905662fcea2da7f3e5d0bf6cf1460fe78",
+   "production": "proposed",
+   "row": 960,
+   "upstream": "proposed"
+  },
+  "PHerc0841-12": {
+   "col": 800,
+   "flags": [],
+   "id": "15e68e20814137c31adb89b299816d5e04729171064dc0563ce35c5176e202e4",
+   "production": "proposed",
+   "row": 720,
+   "upstream": "proposed"
+  }
+ },
+ "proposed": 24,
+ "sources": {
+  "PHerc0814": {
+   "additional": 0,
+   "eligible": 24,
+   "primary": 172,
+   "screened": 350,
+   "selected": 12,
+   "upstream": 139,
+   "winding": "T040"
+  },
+  "PHerc0841": {
+   "additional": 0,
+   "eligible": 131,
+   "primary": 219,
+   "screened": 768,
+   "selected": 12,
+   "upstream": 178,
+   "winding": "T065"
+  }
+ },
+ "summary": {
+  "PHerc0814": {
+   "comparisons": {
+    "guided": {
+     "best": [
+      "PHerc0814-04",
+      2939
+     ],
+     "difference": 19651,
+     "drop_one": [
+      16712,
+      19071
+     ],
+     "losses": 0,
+     "paired": 12,
+     "ties": 0,
+     "wins": 12,
+     "worst": [
+      "PHerc0814-12",
+      580
+     ]
+    },
+    "harmonic": {
+     "best": [
+      "PHerc0814-07",
+      2749
+     ],
+     "difference": 24847,
+     "drop_one": [
+      22098,
+      23942
+     ],
+     "losses": 0,
+     "paired": 12,
+     "ties": 0,
+     "wins": 12,
+     "worst": [
+      "PHerc0814-02",
+      905
+     ]
+    },
+    "initial": {
+     "best": [
+      "PHerc0814-09",
+      1098
+     ],
+     "difference": 7035,
+     "drop_one": [
+      5937,
+      7650
+     ],
+     "losses": 1,
+     "paired": 12,
+     "ties": 0,
+     "wins": 11,
+     "worst": [
+      "PHerc0814-11",
+      -615
+     ]
+    },
+    "plate": {
+     "best": [
+      "PHerc0814-09",
+      1529
+     ],
+     "difference": 8206,
+     "drop_one": [
+      6677,
+      8568
+     ],
+     "losses": 1,
+     "paired": 12,
+     "ties": 0,
+     "wins": 11,
+     "worst": [
+      "PHerc0814-11",
+      -362
+     ]
+    }
+   },
+   "methods": {
+    "guided": {
+     "euclidean3": 10860,
+     "median": 3.607393931514543,
+     "over10": 1655,
+     "p95": 9.450514139371682,
+     "points": 49152,
+     "within3": 21565
+    },
+    "harmonic": {
+     "euclidean3": 10107,
+     "median": 5.463562353498564,
+     "over10": 14061,
+     "p95": 20.17464052869741,
+     "points": 49152,
+     "within3": 16369
+    },
+    "initial": {
+     "euclidean3": 22952,
+     "median": 1.4265635830042318,
+     "over10": 1778,
+     "p95": 9.049472993690815,
+     "points": 49152,
+     "within3": 34181
+    },
+    "plate": {
+     "euclidean3": 22362,
+     "median": 1.630853551638325,
+     "over10": 2372,
+     "p95": 9.876691836770142,
+     "points": 49152,
+     "within3": 33010
+    },
+    "repair": {
+     "euclidean3": 25872,
+     "median": 1.031633820912197,
+     "over10": 274,
+     "p95": 4.691422867548289,
+     "points": 49152,
+     "within3": 41216
+    }
+   }
+  },
+  "PHerc0841": {
+   "comparisons": {
+    "guided": {
+     "best": [
+      "PHerc0841-11",
+      2660
+     ],
+     "difference": 13342,
+     "drop_one": [
+      10682,
+      12974
+     ],
+     "losses": 0,
+     "paired": 12,
+     "ties": 0,
+     "wins": 12,
+     "worst": [
+      "PHerc0841-02",
+      368
+     ]
+    },
+    "harmonic": {
+     "best": [
+      "PHerc0841-10",
+      2781
+     ],
+     "difference": 18878,
+     "drop_one": [
+      16097,
+      18328
+     ],
+     "losses": 0,
+     "paired": 12,
+     "ties": 0,
+     "wins": 12,
+     "worst": [
+      "PHerc0841-08",
+      550
+     ]
+    },
+    "initial": {
+     "best": [
+      "PHerc0841-10",
+      1423
+     ],
+     "difference": 5399,
+     "drop_one": [
+      3976,
+      5495
+     ],
+     "losses": 1,
+     "paired": 12,
+     "ties": 0,
+     "wins": 11,
+     "worst": [
+      "PHerc0841-12",
+      -96
+     ]
+    },
+    "plate": {
+     "best": [
+      "PHerc0841-10",
+      1118
+     ],
+     "difference": 6492,
+     "drop_one": [
+      5374,
+      6559
+     ],
+     "losses": 1,
+     "paired": 12,
+     "ties": 0,
+     "wins": 11,
+     "worst": [
+      "PHerc0841-12",
+      -67
+     ]
+    }
+   },
+   "methods": {
+    "guided": {
+     "euclidean3": 13403,
+     "median": 2.5942729185562063,
+     "over10": 1549,
+     "p95": 9.105550170531952,
+     "points": 49152,
+     "within3": 26794
+    },
+    "harmonic": {
+     "euclidean3": 13979,
+     "median": 3.7568494925552383,
+     "over10": 6401,
+     "p95": 13.254030894098076,
+     "points": 49152,
+     "within3": 21258
+    },
+    "initial": {
+     "euclidean3": 24092,
+     "median": 1.5227495038294152,
+     "over10": 837,
+     "p95": 7.7560348036728834,
+     "points": 49152,
+     "within3": 34737
+    },
+    "plate": {
+     "euclidean3": 22418,
+     "median": 1.6624434242534667,
+     "over10": 850,
+     "p95": 8.150842822663812,
+     "points": 49152,
+     "within3": 33644
+    },
+    "repair": {
+     "euclidean3": 25907,
+     "median": 1.1657292711648175,
+     "over10": 74,
+     "p95": 5.0838648945081255,
+     "points": 49152,
+     "within3": 40136
+    }
+   }
+  },
+  "both": {
+   "comparisons": {
+    "guided": {
+     "best": [
+      "PHerc0814-04",
+      2939
+     ],
+     "difference": 32993,
+     "drop_one": [
+      30054,
+      32625
+     ],
+     "losses": 0,
+     "paired": 24,
+     "ties": 0,
+     "wins": 24,
+     "worst": [
+      "PHerc0841-02",
+      368
+     ]
+    },
+    "harmonic": {
+     "best": [
+      "PHerc0841-10",
+      2781
+     ],
+     "difference": 43725,
+     "drop_one": [
+      40944,
+      43175
+     ],
+     "losses": 0,
+     "paired": 24,
+     "ties": 0,
+     "wins": 24,
+     "worst": [
+      "PHerc0841-08",
+      550
+     ]
+    },
+    "initial": {
+     "best": [
+      "PHerc0841-10",
+      1423
+     ],
+     "difference": 12434,
+     "drop_one": [
+      11011,
+      13049
+     ],
+     "losses": 2,
+     "paired": 24,
+     "ties": 0,
+     "wins": 22,
+     "worst": [
+      "PHerc0814-11",
+      -615
+     ]
+    },
+    "plate": {
+     "best": [
+      "PHerc0814-09",
+      1529
+     ],
+     "difference": 14698,
+     "drop_one": [
+      13169,
+      15060
+     ],
+     "losses": 2,
+     "paired": 24,
+     "ties": 0,
+     "wins": 22,
+     "worst": [
+      "PHerc0814-11",
+      -362
+     ]
+    }
+   },
+   "methods": {
+    "guided": {
+     "euclidean3": 24263,
+     "median": 3.0785326310777705,
+     "over10": 3204,
+     "p95": 9.311793815215893,
+     "points": 98304,
+     "within3": 48359
+    },
+    "harmonic": {
+     "euclidean3": 24086,
+     "median": 4.499179534385437,
+     "over10": 20462,
+     "p95": 17.587612386850807,
+     "points": 98304,
+     "within3": 37627
+    },
+    "initial": {
+     "euclidean3": 47044,
+     "median": 1.4758596713877248,
+     "over10": 2615,
+     "p95": 8.415805895104882,
+     "points": 98304,
+     "within3": 68918
+    },
+    "plate": {
+     "euclidean3": 44780,
+     "median": 1.6476911938115655,
+     "over10": 3222,
+     "p95": 8.950677797923468,
+     "points": 98304,
+     "within3": 66654
+    },
+    "repair": {
+     "euclidean3": 51779,
+     "median": 1.0977333864947099,
+     "over10": 348,
+     "p95": 4.906217483086536,
+     "points": 98304,
+     "within3": 81352
+    }
+   }
+  }
+ },
+ "upstream_proposed": 24
+}

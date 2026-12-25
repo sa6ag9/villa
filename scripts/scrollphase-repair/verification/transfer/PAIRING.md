@@ -1,0 +1,5 @@
+# Source naming correction before the first coordinate array
+
+The original manifest selected `PHerc0814_b1/x_T040_FS100H_pf` and `PHerc0841/x_p841_b1_T040_FS100H_pf`. The first selection run stopped before opening a coordinate array because the mesh metadata do not contain a volume ID. The dataset README explicitly supplies the volume for each collection. Its winding inventories distinguish a batch-local name from a whole-scroll winding index. The first fixed file is winding 40 in the 814 index. The second is **winding 65** in the 841 index, locally named T040 within batch 1. Whole-scroll 841 winding 40 is a different file. Preserve the original file hashes, use the original files and report the correct winding identifiers. No case was evaluated before this correction. The M7 chunks have 192 voxels per side. Allow that actual size and keep the same sampler.
+
+[Dataset and scan references](https://huggingface.co/datasets/GreenTomato5/herculaneum-winding-meshes/tree/04b7eab94d59c24b09968c7c84757c7d7e54de23)
